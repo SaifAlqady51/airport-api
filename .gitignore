@@ -3,7 +3,6 @@
 /node_modules
 
 # env
-.env
 
 # Logs
 logs
@@ -31,9 +30,9 @@ lerna-debug.log*
 *.sublime-workspace
 
 # IDE - VSCode
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
 !.vscode/extensions.json
 .vercel
+config.bat
